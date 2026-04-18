@@ -1,0 +1,27 @@
+name: agenda_ferias
+description: Aplicación de escritorio para gestión de ferias
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Para hacer peticiones HTTP al backend
+  http: ^1.1.0
+  # Para manejo de estado sencillo
+  provider: ^6.0.5
+  # Para formatear fechas
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/   # Para imágenes, íconos, etc.
